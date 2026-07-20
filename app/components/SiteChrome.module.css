@@ -1,0 +1,84 @@
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 18px 20px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #f4f4f6;
+}
+
+.logoMark {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  background: linear-gradient(135deg, oklch(72% 0.15 265), oklch(60% 0.17 285));
+}
+
+.logoText {
+  font-weight: 600;
+  font-size: 17px;
+  letter-spacing: -0.01em;
+  color: #f4f4f6;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.link {
+  font-size: 14.5px;
+  color: #9b9ba4;
+}
+
+.link:hover {
+  color: #ededf0;
+}
+
+.linkActive {
+  font-size: 14.5px;
+  color: #ededf0;
+}
+
+.cta {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0a0a0c;
+  background: #f4f4f6;
+  padding: 9px 18px;
+  border-radius: 8px;
+  transition: opacity 0.15s;
+}
+
+.cta:hover {
+  opacity: 0.85;
+  color: #0a0a0c;
+}
+
+.footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 26px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1120px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.footerText {
+  font-size: 13.5px;
+  color: #6f6f78;
+}
